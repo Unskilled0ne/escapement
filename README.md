@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `escapement` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # escapement
 
 **XSS output encoding, proven both ways in CI: a payload is live without autoescaping and inert with it.**
